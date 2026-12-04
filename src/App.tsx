@@ -330,8 +330,7 @@ export default function App() {
       }
 
       announcement =
-        `Agora é a vez de ${players[nextIndex].name}. Letra ${letter}. Categoria ${category}.`;
-    }
+  `É a vez de ${players[nextIndex].name}.`;
 
     setCurrent(nextIndex);
 
